@@ -1,0 +1,14 @@
+{
+  "frontend/src/App.tsx": "Main application component that sets up the 3D Canvas with React Three Fiber, renders the game scene, UI overlay, and footer with attribution.",
+  "frontend/src/components/GameScene.tsx": "3D scene container that sets up lighting, camera controls, physics, and renders all game objects (grid, player, monster, goal, walls) with proper ref initialization.",
+  "frontend/src/components/Grid.tsx": "Renders the 10x10 game grid with alternating colored tiles and a ground plane for the 3D environment.",
+  "frontend/src/components/Player.tsx": "Blue cube representing the player with keyboard controls (arrow keys) and physics-based rendering.",
+  "frontend/src/components/Monster.tsx": "Red cube representing the monster that automatically chases the player with subtle rotation animation.",
+  "frontend/src/components/Goal.tsx": "Green cube representing the toilet goal with floating and rotating animations.",
+  "frontend/src/components/Wall.tsx": "Gray cube representing walls that block movement for both player and monster.",
+  "frontend/src/components/GameUI.tsx": "UI overlay displaying game instructions, controls, and win/lose modals with restart functionality.",
+  "frontend/src/lib/gameStore.ts": "Zustand store managing all game state including positions, collision detection, movement logic, and win/lose conditions.",
+  "frontend/src/hooks/useQueries.ts": "Empty file as no backend queries are needed for this frontend-only game.",
+  "frontend/index.css": "Global styles with purple-themed OKLCH color system for dark mode game aesthetic.",
+  "frontend/src/index.css": "Global styles with purple-themed OKLCH color system for dark mode game aesthetic."
+}
